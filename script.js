@@ -7,7 +7,7 @@ let image = document.querySelector("#image img"); // Image icon inside the uploa
 let imageinput = document.querySelector("#image input"); // Hidden file input element
 
 // API endpoint for Gemini AI with placeholder key
-const Api_Url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyC4HeqacBfjCLpDv-Fl2K9PMhpBal3n5M8";
+const Api_Url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=API_KEY";
 
 // User object to store message and file data
 let user = {
