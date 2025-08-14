@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive layout on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title -->
+    <title>Ai Chat Bot</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Chat container where messages appear -->
+    <div class="chat-container">
+
+        <!-- Initial AI message box -->
+        <div class="ai-chat-box">
+            <img src="AiImage.png" alt="" id="AiImage" width="8%">
+            <div class="ai-chat-area">
+                How can I help you?
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Area where user inputs messages and uploads images -->
+    <div class="prompt-area">
+        <!-- Text input field -->
+        <input type="text" id="prompt" placeholder="Message....">
+
+        <!-- Image upload button -->
+        <button id="image">
+            <img src="img.svg" alt="">
+            <!-- Hidden file input for image selection -->
+            <input type="file" accept="image/*" hidden>
+        </button>
+
+        <!-- Submit button for sending message -->
+        <button id="submit">
+            <img src="submit.svg" alt="">
+        </button>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
